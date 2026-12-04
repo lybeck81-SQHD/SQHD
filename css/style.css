@@ -605,25 +605,15 @@ h3 {
   min-width: 0;
 }
 
-.product-card--teaser {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-  align-items: center;
-  gap: 1.5rem;
-  color: var(--ink);
-}
-
 .product-teaser {
   position: relative;
   display: flex;
-  min-height: 260px;
-  aspect-ratio: auto;
+  aspect-ratio: .83;
   overflow: hidden;
   align-items: flex-start;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(1.2rem, 2.4vw, 2rem);
+  padding: clamp(.9rem, 1.4vw, 1.4rem);
   color: var(--paper);
   background:
     radial-gradient(ellipse at 90% 15%, rgba(215, 201, 177, .18), transparent 38%),
@@ -657,23 +647,23 @@ h3 {
   z-index: 1;
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(2rem, 4vw, 3.8rem);
+  font-size: clamp(1.45rem, 2.4vw, 2.2rem);
   line-height: .9;
   text-transform: uppercase;
 }
 
 .product-teaser__note {
-  margin-top: 1.3rem;
+  margin-top: .9rem;
   font-family: var(--marker);
-  font-size: .85rem;
+  font-size: .7rem;
   transform: rotate(-4deg);
 }
 
 .product-teaser__logo {
   position: absolute;
-  right: 1.25rem;
-  bottom: 1.2rem;
-  width: clamp(4.5rem, 7vw, 6rem);
+  right: 1rem;
+  bottom: 1rem;
+  width: 3.5rem;
   height: auto;
   filter: brightness(0) invert(1);
 }
@@ -1692,23 +1682,6 @@ h3 {
     row-gap: 2rem;
   }
 
-  .product-card--teaser {
-    display: grid;
-    grid-column: 1 / -1;
-    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-    align-items: center;
-    gap: 1.25rem;
-  }
-
-  .product-teaser {
-    min-height: 220px;
-    aspect-ratio: auto;
-  }
-
-  .product-teaser__title {
-    font-size: clamp(2rem, 6vw, 3rem);
-  }
-
   .made-order__copy {
     padding: 3rem;
   }
@@ -2002,13 +1975,8 @@ h3 {
     gap: 1.5rem .65rem;
   }
 
-  .product-card--teaser {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
   .product-teaser {
-    min-height: 190px;
+    aspect-ratio: .78;
     padding: 1.1rem;
   }
 
@@ -2024,7 +1992,7 @@ h3 {
   }
 
   .product-teaser__title {
-    font-size: 2.4rem;
+    font-size: 1.55rem;
   }
 
   .product-teaser__note {
