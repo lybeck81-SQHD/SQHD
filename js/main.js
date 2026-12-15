@@ -76,6 +76,41 @@ document.querySelectorAll("[data-product-carousel]").forEach((carousel) => {
   }, { passive: true });
 });
 
+document.querySelectorAll("[data-logo-picker]").forEach((picker) => {
+  const slides = Array.from(picker.querySelectorAll("[data-logo-slide]"));
+  const name = picker.querySelector("[data-logo-name]");
+  let activeIndex = 0;
+  let touchStartX = 0;
+
+  const showLogo = (index) => {
+    activeIndex = (index + slides.length) % slides.length;
+    slides.forEach((slide, slideIndex) => {
+      slide.hidden = slideIndex !== activeIndex;
+    });
+    if (name) name.textContent = slides[activeIndex].dataset.logoTitle || "";
+  };
+
+  picker.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    const button = event.target.closest("[data-logo-prev], [data-logo-next]");
+    if (!(button instanceof HTMLButtonElement)) return;
+    showLogo(activeIndex + (button.hasAttribute("data-logo-next") ? 1 : -1));
+  });
+
+  picker.addEventListener("touchstart", (event) => {
+    if (event.touches.length === 1) touchStartX = event.touches[0].clientX;
+  }, { passive: true });
+
+  picker.addEventListener("touchend", (event) => {
+    if (!touchStartX || !event.changedTouches.length) return;
+    const distance = event.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(distance) > 45) showLogo(activeIndex + (distance < 0 ? 1 : -1));
+    touchStartX = 0;
+  }, { passive: true });
+
+  showLogo(0);
+});
+
 const productLightbox = document.querySelector("[data-product-lightbox]");
 
 if (productLightbox instanceof HTMLDialogElement) {

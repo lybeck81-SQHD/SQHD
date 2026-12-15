@@ -62,9 +62,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/tokens.css?v=20261127">
-    <link rel="stylesheet" href="css/style.css?v=20261127">
-    <script src="js/main.js?v=20261127" defer></script>
+    <link rel="stylesheet" href="css/tokens.css?v=20261215">
+    <link rel="stylesheet" href="css/style.css?v=20261215">
+    <script src="js/main.js?v=20261215" defer></script>
     <title>SQUAREHEAD | Independent Streetwear</title>
   </head>
   <body>
@@ -443,15 +443,33 @@
       </section>
 
       <section class="made-order" aria-labelledby="made-title">
-        <div class="made-order__art">
-          <img src="assets/images/moodboard/moodboard-image 14.png" alt="A work-in-progress from the Squarehead studio" loading="lazy">
-          <span class="made-order__caption">Less waste. More weird stuff.</span>
+        <div class="made-order__art logo-picker" data-logo-picker role="region" aria-label="Choose a Squarehead logo">
+          <span class="logo-picker__eyebrow">Choose a face</span>
+          <div class="logo-picker__stage">
+            <img src="assets/print logos/Logo.svg" alt="Squarehead Boxhead logo" data-logo-slide data-logo-title="The Boxhead">
+            <img src="assets/print logos/S Q H D.png" alt="Squarehead SQHD wordmark" data-logo-slide data-logo-title="SQHD Grid" hidden>
+            <img src="assets/print logos/Logo -Japan.svg" alt="Squarehead Japan-style logo" data-logo-slide data-logo-title="Tokyo Head" hidden>
+            <img src="assets/print logos/Logo split text 2 rows.png" alt="Squarehead split text logo" data-logo-slide data-logo-title="Split Signal" hidden>
+            <img src="assets/print logos/ORG Horizontal.png" alt="Squarehead horizontal organization logo" data-logo-slide data-logo-title="The Original" hidden>
+            <img src="assets/print logos/Baseboll.svg" alt="Squarehead baseball-style logo" data-logo-slide data-logo-title="Clubhouse" hidden>
+            <img src="assets/print logos/Full logo -.png" alt="Full Squarehead logo" data-logo-slide data-logo-title="The Whole Head" hidden>
+          </div>
+          <div class="logo-picker__footer">
+            <button class="logo-picker__button" type="button" data-logo-prev aria-label="Previous logo">
+              <svg class="icon-arrow icon-arrow--left" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+            </button>
+            <span class="logo-picker__name" data-logo-name aria-live="polite">The Boxhead</span>
+            <button class="logo-picker__button" type="button" data-logo-next aria-label="Next logo">
+              <svg class="icon-arrow icon-arrow--right" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </button>
+          </div>
         </div>
         <div class="made-order__copy">
           <p class="eyebrow">03 / Your shirt, your rules</p>
           <h2 id="made-title">Made when<br>ordered<span>.</span></h2>
-          <p>Got a shirt that already fits like it should? Bring it. Then choose your Squarehead logo, pick the placement and decide how it gets done — spray, print, bleaching or something in between. No warehouse nonsense. No bad fit. You bring the piece you love. We make it loud.</p>
-          <a class="text-link text-link--light" href="mailto:lybeck81@gmail.com?subject=Custom%20SQUAREHEAD%20piece&amp;body=Hi%2C%0D%0A%0D%0AI%27d%20like%20to%20make%20a%20custom%20piece.%0D%0A%0D%0AThe%20shirt%20I%20want%20to%20use%3A%0D%0AThe%20logo%20or%20design%20I%20want%3A%0D%0AThe%20placement%3A%0D%0AThe%20technique%20%28spray%2C%20print%2C%20bleaching%2C%20etc.%29%3A%0D%0A%0D%0AThanks%21">Choose your piece <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+          <p>Got a shirt that already fits like it should? Bring it. Spin through the logotypes, mix a few together, choose the placement and decide how it gets done — spray, print, bleaching or something in between. No warehouse nonsense. No bad fit. You bring the piece you love. We make it loud.</p>
+          <p class="made-order__mix">Mix it. Match it. Make it yours.</p>
+          <a class="text-link text-link--light" href="mailto:lybeck81@gmail.com?subject=Custom%20SQUAREHEAD%20piece&amp;body=Hi%2C%0D%0A%0D%0AI%27d%20like%20to%20make%20a%20custom%20piece.%0D%0A%0D%0AThe%20shirt%20I%20want%20to%20use%3A%0D%0AThe%20logotypes%20I%20want%20to%20mix%3A%0D%0AThe%20placement%3A%0D%0AThe%20technique%20%28spray%2C%20print%2C%20bleaching%2C%20etc.%29%3A%0D%0A%0D%0AThanks%21">Choose your piece <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
           <span class="made-order__scribble" aria-hidden="true">Pick it.<br>Mark it. Yours.</span>
         </div>
       </section>
